@@ -59,7 +59,7 @@ $json = <<<'JSON'
   },
   "admin": {
     "user": "admin",
-    "hash": "$2y$12$cLNzSfKo62tz1r6agDfc2ujITxvw5ciVN4gg23G25549hoT9MH11e"
+    "hash": "$2y$12$u8m3qhIeuWyIXDqP7cv1kOuIFaK/YWcL7ssftv5LzA48H8O1gdn4S"
   }
 }
 JSON;
